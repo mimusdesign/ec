@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Project Manager,Full-time,,,"Quito, Pichincha, Ecuador",Business Consulting and Services,2026-12-04,2027-03-10,"💼 Empleo en Quito: Project Manager de Marketing (presencial). ¿Gestionas proyectos con orden y usas IA para entregar más rápido? 📊En Interhelp coordinamos proyectos de marketing, contenido y CRM para nuestros clientes. Tu rol:
+• Planificar el alcance, los cronogramas, los recursos y los entregables.
+• Coordinar a los equipos de diseño, producción, trafficking y CRM.
+• Ser el punto de contacto con los clientes y controlar horas y rentabilidad.🤖 IA que usarás a diario:
+• Notion AI, Chat GPT o Claude para planificación, actas y documentación.
+• Automatización de seguimiento y reportes con IA.
+• Agentes de IA para optimizar procesos del equipo.
+• Análisis de datos y de riesgos de proyecto con IA.
+• Capacidad para identificar dónde la IA mejora la eficiencia operativa.📌 Requisito: 3+ años gestionando proyectos, preferiblemente en agencias.📍 Presencial – Quito | 🕒 Tiempo completo | 💰 A convenir",https://interhelp.io,https://www.linkedin.com/company/lnterhelp-,Inter.Help,https://media.licdn.com/dms/image/v2/D560BAQFN5TjPjlO6jA/company-logo_200_200/B56Z6PhZBEJoAI-/0/1780524355865/intehelp_logo?e=2147483647&v=beta&t=jS5l50xJ-dLKlXhDOSZvb89yY_BNwVxAS5ndSV-rLuY,Business Consulting and Services,2011,Self-Employed,https://interhelp.io/,"North Miami Beach, Florida","Somos Interhelp, Solutions Partner oficial de HubSpot en LATAM con +15 años de experiencia operando CRM para empresas B2B.
+
+LA DIFERENCIA QUE OPERAMOS:
+Configurar HubSpot lo hace cualquier agencia técnica. Operarlo, hacer que la herramienta le rinda al negocio cada mes, es otro trabajo. Es el que hacemos nosotros.
+
+QUÉ HACEMOS:
+· Implementación HubSpot (Marketing, Sales, Service Hubs)
+
+· RevOps continuo: operación mensual de la herramienta
+
+· Sales Enablement: pipelines, playbooks, automatizaciones
+
+· Inbound Marketing: contenido + pauta + nurturing integrado
+
+· Reporting estratégico: dashboards que se discuten, no se archivan
+
+CLIENTES TIER 1 EN LATAM:
+Produbanco, USFQ, Innova Schools, Grupo Danec, Chevignon, entre otros.
+
+DÓNDE OPERAMOS:
+Sede en Ecuador. Operamos clientes en Colombia, México y expansión LATAM.
+
+ESCRÍBENOS:
+Agenda un diagnóstico sin compromiso de 30 minutos:
+
+HubSpot que rinde. ""Growth, proven""",https://ec.linkedin.com/jobs/view/project-manager-at-inter-help-4500609433,2027-03-10,"1200,00 ARS
+ -
+ 1400,00 ARS"
 Software Engineer Backend II,Full-time,Master's Degree,,"Cuenca, Azuay, Ecuador",Software Development,2026-12-09,2027-03-10,"¿Te animas a construir el futuro de Latinoamérica? 🚀En Rappi construimos la Super App que cambia la vida de millones de personas cada día. Somos un equipo apasionado por la velocidad, la ejecución y los resultados reales. Aquí hacemos que las cosas pasen. Si te mueve resolver problemas de escala real, aprender en tiempo récord y ver el impacto de tus ideas en cuestión de días, este es tu lugar.¿Quieres escribir el código que decide qué, cuánto y cuándo comprar para miles de productos? 📦📈El reto El corazón de nuestro motor de planeación de demanda son los procesos de forecast, reposición, rebalanceo de inventario y optimización de transferencias, escritos en Python con pandas, scipy y OR-Tools. Buscamos a alguien que mantenga y evolucione esa lógica, que la haga más rápida y confiable, y que construya nuevas capacidades con Producto y con los planners. Diseñar, desarrollar y mantener microservicios y APIs que sostienen la plataforma core de Rappi, asegurando calidad de código, performance y disponibilidad en producción. Tus desafíos Mantener y depurar los procesos del motor de planeación de demanda: forecast, desagregación, planes de compra, rebalanceo y transferencias Partir módulos de miles de líneas en componentes testeables, sin cambiar los resultados que se entregan Implementar nuevas reglas y algoritmos que piden los planners y Producto Validar con Data la calidad de los resultados (forecast, quiebres de stock, sobreinventario)Investigar incidentes de ""el plan dio un número raro"" hasta encontrar la causa en los datos o en el código Serás un gran fit 2+ años en desarrollo backend, con al menos 1 en Python en producción Universitario completo en Ingeniería de Sistemas, Industrial, Matemáticas o afín; postgrado deseable. Inglés intermedio-avanzado (B 2+)Experiencia con sistemas de muchos datos o lógica de negocio compleja Experiencia en supply chain, retail, e-commerce o quick-commerce (deseable)Lo que necesitas dominar Python avanzado, en dos frentes: Backend: Django y Django REST Framework en producción, incluyendo llevar lógica de negocio compleja a producción Datos: pandas y numpy a nivel experto, con código vectorizado y optimización de memoria y rendimiento Postgre SQL y SQL avanzado: SQL escrito a mano, optimización de queries, índices, planes de ejecución, análisis y transformación de grandes volúmenes, y multi-tenancy por schema Celery y Redis: colas, reintentos, tareas largas, caché y diagnóstico de workers Diseño de APIs REST y autenticación: JWT, OAuth 2 y SSOMantenimiento de sistemas legados: refactor incremental, tests de regresión y entender código sin documentación Optimización matemática o estadística: investigación de operaciones (OR-Tools, Pu LP, programación lineal o entera) o una base sólida en estadística y series de tiempo (statsmodels, scipy)Lo que te hace diferente Ownership de un sistema heredado, atención al detalle (los números se convierten en compras reales), autonomía para aprender código sin documentación, colaboración con Producto y Data, comunicación clara, mentoría y mentalidad de mejora continua. Ownership total sobre el código que escribes y la pasión de mejorarlo cada día. En Rappi, la diversidad nos hace más fuertes Creemos que los equipos diversos e inclusivos construyen los mejores productos, y buscamos activamente personas de todos los géneros, edades, orígenes, religiones y orientaciones sexuales. Si quieres construir el futuro de Latinoamérica, tu lugar es aquí.¿Te unes al equipo? En Rappi, el límite lo pones tú. Si te apasiona aprender en movimiento y construir soluciones que escalan a millones, queremos conocerte.",https://about.rappi.com/es/inicio,https://www.linkedin.com/company/rappi,Rappi,https://media.licdn.com/dms/image/v2/D4E0BAQFMcVrvdd9ghw/company-logo_200_200/company-logo_200_200/0/1709137641237/rappi_logo?e=2147483647&v=beta&t=k6I5vCNEc5vR2RK1z4HYFwvPK_-uCYvFX0gEChW-GzM,Software Development,2015,Privately Held,https://about.rappi.com/es/inicio,Latinoamérica,"Born in Latin America. Built to move it forward.
 
 Rappi is one of Latin America’s leading technology companies, pioneering the future of digital commerce, convenience, and ultra-fast delivery.
