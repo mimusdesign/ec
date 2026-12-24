@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"LLM Applications Engineer (Remote, Ambato)",Full-time,,1 - 2 Years,Ecuador,Advertising Services,2026-12-22,2027-03-24,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As LLM Applications Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://ec.linkedin.com/jobs/view/llm-applications-engineer-remote-ambato-at-blacksmith-agency-4504529292,2027-03-24,"3400,00 US$
+ -
+ 5000,00 US$"
 SQL Engineer - Remote Work | REF305628,Full-time,,3 - 5 Years,Ecuador,IT Services and IT Consulting,2026-12-22,2027-03-24,"At Baires Dev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4, 000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. SQL Engineer at Baires Dev We are looking for SQL Engineers to join our Internal Engineering team and participate in developing our lead generation platform, which generates millions of dollars in revenue each year. Our teams are multicultural and distributed throughout the world. We are looking for proactive people that are passionate about technology, and collaborative and creative team players. This is an excellent opportunity for those professionals looking to develop in one of the fastest-growing companies in the industry! These Developers Will Face Numerous Technical Challenges Develop, review and improve complex SQL scripts. Fix database performance issues and ensure that best practices are followed. Diagnose complex database setups, and communicate clearly through its resolution. Monitor database health. Identify process improvements, develop solutions, and coordinate efforts with other key team members. Identify and triage system issues and work with our development team to drive resolution. Facilitate training for the development team. Here Is What We Are Looking For 5+ years of experience in MS SQL Development. Proficient with analysis, troubleshooting, and problem-solving. Experience working with extra large databases. Hands-on experience with managing data loads and data quality. Advanced English level. How We Make Your Work (and Your Life) Easier 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred Hardware and software setup for you to work from home. Flexible hours: create your own schedule. Paid parental leaves, vacations, and national holidays. Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent. Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities. Join a global team where your unique talents can truly thrive!",https://www.bairesdev.com/careers,https://www.linkedin.com/company/bairesdev,BairesDev,https://media.licdn.com/dms/image/v2/D4E0BAQGNvQASzrdL_w/company-logo_200_200/company-logo_200_200/0/1687874736484/bairesdev_logo?e=2147483647&v=beta&t=1x4m_AFUqlUMZRbye1rU_IE4xDg5VLZsJ8HB0tg4Svk,IT Services and IT Consulting,2009,Privately Held,https://www.bairesdev.com/,"San Francisco, California","BairesDev is your expert partner, working alongside you to build high-quality software — AI for the speed, top 1% engineers for the precision.
 
 We mean ""top 1%"" literally: we receive more than 2 million applications a year and hire fewer than 1% of them. That is the standard every engineer on your team has met — 4,000+ senior engineers across the Americas and the Caribbean, in 50 countries, working in your time zone.
@@ -5568,6 +5604,3 @@ Ready when you are: https://www.ewor.com/apply
 Still unsure? Check out our FAQs: https://www.ewor.com/faq",https://ec.linkedin.com/jobs/view/mobility-co-founder-cfo-100-%25-remote-m-f-d-at-ewor-4503996305,2027-03-19,"6000,00 US$
  -
  7500,00 US$"
-Auxiliar de Farmacia,Full-time,,,"Guayaquil, Guayas, Ecuador",Administration & Operations,2026-10-12,2027-03-19,AUXILIAR DE FARMACIAEn DIFARE – Cruz Azul queremos sumar nuevos talentos a nuestro equipo de trabajo. Localidades Naranjal Milagro Puerto Inca Requisitos Disponibilidad inmediata. Disponibilidad para trabajar en turnos rotativos. Experiencia en farmacia o atención al cliente. Cursos o capacitaciones en farmacia (deseable).,http://www.grupodifare.com,https://ec.linkedin.com/company/grupo-difare,Grupo DIFARE,https://media.licdn.com/dms/image/v2/D4E0BAQGpgTaPH2fBJg/company-logo_200_200/B4EZsZtHOaHcAI-/0/1765662817176?e=2147483647&v=beta&t=Rl7tQ5XaBBZOjZ_-W4shX8JA2uY6WT3NknuCAjh_Y1A,Retail & E-commerce,,,http://www.grupodifare.com,22 enero 2025 DIFARE y el Ministerio de Trabajo unen esfuerzos para fomentar la empleabilidad juvenil en Ecuador,"Somos un conjunto de empresas de capital 100% ecuatoriano que desde 1984 ha impulsado el Sector Farmacéutico del país, enfocando nuestra gestión en la Distribución, Desarrollo de Farmacias y Representaciones de Productos.
-
-Nuestro propósito es trabajar para mejorar la calidad de la salud y el bienestar de las personas, contribuyendo al sector farmacéutico y de consumo.",https://ec.linkedin.com/jobs/view/auxiliar-de-farmacia-at-grupo-difare-4502173531,2027-03-19,
